@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free online image tools. Compress, resize, convert, crop, rotate and edit images directly in your browser.">
+  <meta name="theme-color" content="#101827">
+  <title>PIXORA — Free Online Image Tools</title>
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="PIXORA home"><span class="brand-mark">P</span> PIXORA</a>
+    <nav><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+    <a class="nav-cta" href="#tools">Explore tools</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> FREE ONLINE IMAGE TOOLS</div>
+      <h1>Make every image<br><em>work better.</em></h1>
+      <p class="hero-copy">Compress, resize, convert and edit your images in seconds. No account, no installation, and your files stay on your device.</p>
+      <a class="primary-btn" href="#tools">Explore all tools <span>↗</span></a>
+      <div class="trust-row"><span>✓ Free to use</span><span>✓ Browser-based</span><span>✓ No sign-up</span></div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card card-back"><div class="art-shape"></div></div>
+        <div class="art-card card-front"><div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="art-label">YOUR IMAGE, SIMPLIFIED</div></div>
+        <div class="floating-chip chip-one">↘ Smaller files</div><div class="floating-chip chip-two">✦ Easy editing</div>
+      </div>
+    </section>
+
+    <section class="tool-section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">THE TOOLKIT</div><h2>Everything you need.</h2></div><p>Choose a tool to get started. Your image is processed locally in your browser.</p></div>
+      <div class="tool-grid">
+        <button class="tool-card selected" data-tool="compress"><span class="tool-icon">⇩</span><b>Image Compressor</b><small>Reduce file size</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="resize"><span class="tool-icon">⤢</span><b>Image Resizer</b><small>Change dimensions</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="convert"><span class="tool-icon">⇄</span><b>Image Converter</b><small>JPG, PNG, WebP</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="crop"><span class="tool-icon">⌗</span><b>Image Cropper</b><small>Crop by dimensions</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="rotate"><span class="tool-icon">⟳</span><b>Rotate Image</b><small>Rotate 90° at a time</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="flip"><span class="tool-icon">⇋</span><b>Flip Image</b><small>Horizontal or vertical</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="gray"><span class="tool-icon">◐</span><b>Grayscale</b><small>Black and white</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="blur"><span class="tool-icon">◌</span><b>Image Blur</b><small>Adjust blur strength</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="adjust"><span class="tool-icon">☼</span><b>Color Adjuster</b><small>Brightness and contrast</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="workspace-head"><div><div class="eyebrow">IMAGE WORKSPACE</div><h2 id="workspace-title">Image Compressor</h2><p id="workspace-desc">Make your image file smaller while keeping good visual quality.</p></div><span class="private-pill">● Private browser processing</span></div>
+      <div class="workspace">
+        <div class="upload-panel" id="drop-zone">
+          <input id="file-input" type="file" accept="image/*" hidden>
+          <div class="upload-symbol">↑</div>
+          <h3>Drop your image here</h3>
+          <p>or choose a file from your device</p>
+          <button class="secondary-btn" id="choose-file">Choose image</button>
+          <small>Supported: JPG, PNG, WebP, GIF (first frame). Max file size: 20 MB.</small>
+        </div>
+        <div class="editor-panel hidden" id="editor-panel">
+          <div class="preview-wrap"><img id="preview" alt="Selected image preview"></div>
+          <div class="file-meta"><span id="file-name">image.jpg</span><span id="file-info">0 × 0 · 0 KB</span></div>
+          <div class="controls" id="controls"></div>
+          <div class="action-row"><button class="secondary-btn" id="reset-btn">Choose another</button><button class="primary-btn" id="process-btn">Process image <span>→</span></button></div>
+          <div class="result hidden" id="result"><div><b id="result-title">Your image is ready</b><p id="result-info"></p></div><a class="download-btn" id="download-btn" download="pixora-image.webp">Download image ↓</a></div>
+        </div>
+      </div>
+      <p class="privacy-note">Your image is processed on your device. It is not sent to PIXORA or uploaded to a server by this website.</p>
+    </section>
+
+    <section class="how-section" id="how"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Three steps. That's it.</h2><div class="steps"><article><span>01</span><h3>Choose a tool</h3><p>Select the image task you want to complete.</p></article><article><span>02</span><h3>Add your image</h3><p>Pick a file from your phone, tablet or computer.</p></article><article><span>03</span><h3>Download</h3><p>Process your image and save the result.</p></article></div></section>
+
+    <section class="faq-section" id="faq"><div class="eyebrow">GOOD TO KNOW</div><h2>Frequently asked questions.</h2>
+      <details><summary>Are these tools free?</summary><p>Yes. This starter website has no payment or account system. You are responsible for any hosting or domain costs.</p></details>
+      <details><summary>Are my images uploaded?</summary><p>No. Image processing happens in your browser using JavaScript and the Canvas API. Your hosting provider may still collect ordinary website visit logs.</p></details>
+      <details><summary>Which formats are supported?</summary><p>Common browser-supported formats include JPEG, PNG, WebP and GIF (the first frame only). Actual support can vary by browser.</p></details>
+      <details><summary>Why can an output file be larger?</summary><p>Some formats, quality settings and images produce larger files. Try a different format or quality setting.</p></details>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">P</span> PIXORA</a><p>Free image tools that work right in your browser.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:YOUR-EMAIL@example.com">Contact</a></div><small>© <span id="year"></span> PIXORA. Replace this starter contact and domain information before publishing.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
